@@ -1,0 +1,25 @@
+:root {
+  --np-color-primary: #0b1220;
+  --np-color-secondary: #a9b7c9;
+  --np-color-tertiary: #2dd4bf;
+  --np-color-neutral: #05090f;
+  --np-color-surface-raised: #101b2d;
+  --np-color-text-primary: #e6edf6;
+  --np-color-text-inverse: #04211e;
+  --np-color-accent-strong: #0d9488;
+  --np-color-border: #ffffff17;
+  --np-color-border-strong: #ffffff29;
+  --np-color-info: #93c5fd;
+  --np-color-danger: #f87171;
+  --np-spacing-xs: 4px;
+  --np-spacing-sm: 8px;
+  --np-spacing-md: 16px;
+  --np-spacing-lg: 24px;
+  --np-spacing-xl: 32px;
+  --np-spacing-2xl: 48px;
+  --np-spacing-3xl: 64px;
+  --np-rounded-sm: 6px;
+  --np-rounded-md: 10px;
+  --np-rounded-lg: 14px;
+  --np-rounded-pill: 999px;
+}
